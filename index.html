@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nişantaşı Dental Studio | Dijital Gülüş Tasarımı & İmplant — İstanbul</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    h1, h2, .serif { font-family: 'DM Serif Display', serif; }
+  </style>
+</head>
+<body class="bg-[#F8FAFC] text-[#0F172A] antialiased">
+
+  <!-- Top Bar -->
+  <div class="bg-[#0F172A] text-slate-300 text-xs py-2 px-5">
+    <div class="max-w-6xl mx-auto flex flex-wrap justify-between items-center gap-2">
+      <span data-i18n="top_bar">Teşvikiye Mah. Vali Konağı Cad. Nişantaşı / İstanbul • Ücretsiz İlk Muayene & 3D Tarama</span>
+      <span class="text-teal-300 font-medium">TR / EN Multilingual Care</span>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-5 py-4 flex items-center justify-between gap-3">
+      <a href="#" class="flex items-center gap-2.5">
+        <span class="w-8 h-8 rounded-lg bg-teal-700 text-white flex items-center justify-center font-bold text-sm">N</span>
+        <span class="serif text-xl tracking-tight text-slate-900">Nişantaşı Dental</span>
+      </a>
+
+      <nav class="hidden md:flex gap-7 text-sm font-medium text-slate-600">
+        <a href="#treatments" data-i18n="nav_treat" class="hover:text-teal-700 transition">Tedaviler</a>
+        <a href="#why" data-i18n="nav_why" class="hover:text-teal-700 transition">Neden Biz?</a>
+        <a href="#estimator" data-i18n="nav_est" class="hover:text-teal-700 transition">Planlama</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <button id="langBtn" onclick="switchLang()" class="border border-slate-300 text-xs font-semibold px-3 py-2 rounded-lg hover:bg-slate-100 transition">
+          EN
+        </button>
+        <a href="https://wa.me/905550000000?text=Merhaba%2C%20%C3%BCcretsiz%20%C3%B6n%20muayene%20ve%20tedavi%20plan%C4%B1%20i%C3%A7in%20bilgi%20almak%20istiyorum."
+           target="_blank"
+           data-i18n="nav_cta"
+           class="bg-teal-700 hover:bg-teal-800 text-white text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-lg transition">
+          Randevu Al
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="max-w-6xl mx-auto px-5 pt-12 pb-16 md:pt-20 md:pb-24 grid md:grid-cols-2 gap-12 items-center">
+    <div>
+      <span data-i18n="hero_tag" class="inline-block text-xs font-semibold uppercase tracking-wider text-teal-800 bg-teal-50 border border-teal-200 px-3 py-1 rounded-full mb-5">
+        Sağlık Turizmi Yetki Belgeli Klinik
+      </span>
+      <h1 data-i18n="hero_title" class="text-4xl sm:text-5xl leading-[1.12] text-slate-900 mb-5">
+        Doğal görünümlü gülüş tasarımı, ağrısız ve şeffaf tedavi süreci.
+      </h1>
+      <p data-i18n="hero_sub" class="text-base sm:text-lg text-slate-600 leading-relaxed mb-8">
+        3D dijital ağız içi tarama ile tedavinize başlamadan önce yeni gülüşünüzü görün. Sürpriz maliyetler olmadan uzman hekim kadromuzla tanışın.
+      </p>
+
+      <div class="flex flex-wrap gap-3">
+        <a href="#estimator" data-i18n="hero_btn1" class="bg-teal-700 hover:bg-teal-800 text-white font-semibold px-6 py-3.5 rounded-xl transition shadow-sm">
+          Tedavi Planı Oluştur
+        </a>
+        <a href="https://wa.me/905550000000" target="_blank" data-i18n="hero_btn2" class="bg-white border border-slate-300 hover:bg-slate-50 text-slate-800 font-semibold px-6 py-3.5 rounded-xl transition">
+          WhatsApp Ön Görüşme
+        </a>
+      </div>
+
+      <!-- Trust Metrics -->
+      <div class="mt-9 pt-6 border-t border-slate-200 grid grid-cols-3 gap-4 text-sm">
+        <div>
+          <p class="text-xl font-bold text-slate-900">12+ Yıl</p>
+          <p data-i18n="stat_1" class="text-xs text-slate-500">Klinik Deneyim</p>
+        </div>
+        <div>
+          <p class="text-xl font-bold text-slate-900">4.9 / 5 ★</p>
+          <p data-i18n="stat_2" class="text-xs text-slate-500">680+ Hasta Yorumu</p>
+        </div>
+        <div>
+          <p class="text-xl font-bold text-slate-900">5 Gün</p>
+          <p data-i18n="stat_3" class="text-xs text-slate-500">Hızlı Dijital Tasarım</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero Image -->
+    <div class="relative">
+      <div class="aspect-[4/3] rounded-3xl overflow-hidden shadow-xl bg-slate-200">
+        <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1000&q=80"
+             alt="Modern dental clinic in Istanbul"
+             class="w-full h-full object-cover" />
+      </div>
+      <div class="mt-4 sm:mt-0 sm:absolute sm:-bottom-5 sm:left-6 bg-white p-4 rounded-2xl shadow-lg border border-slate-200 flex items-center gap-3.5">
+        <div class="w-10 h-10 rounded-full bg-teal-50 text-teal-700 flex items-center justify-center font-bold">✓</div>
+        <div>
+          <p data-i18n="badge_title" class="text-sm font-bold text-slate-900">İsviçre & Alman İmplant Sistemleri</p>
+          <p data-i18n="badge_sub" class="text-xs text-slate-500">Uluslararası sertifikalı ve ömür boyu garantili</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Treatments -->
+  <section id="treatments" class="bg-white border-y border-slate-200 py-16 md:py-24 px-5">
+    <div class="max-w-6xl mx-auto">
+      <div class="max-w-2xl mb-12">
+        <h2 data-i18n="treat_title" class="text-3xl sm:text-4xl text-slate-900 mb-3">Uzmanlık Alanlarımız</h2>
+        <p data-i18n="treat_sub" class="text-slate-600">Her tedavi planı yüz hatlarınıza, diş yapınıza ve zaman planınıza göre kişiselleştirilir.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="p-7 rounded-2xl bg-[#F8FAFC] border border-slate-200 hover:border-teal-600/40 transition">
+          <span class="text-xs font-semibold text-teal-700 uppercase">01 • Estetik</span>
+          <h3 data-i18n="t1_title" class="text-xl font-bold mt-2 mb-2">Zirkonyum & Porselen Lamina</h3>
+          <p data-i18n="t1_desc" class="text-sm text-slate-600 leading-relaxed mb-4">
+            Diş dokusunu minimum düzeyde koruyarak ışık geçirgenliği yüksek, doğal beyazlıkta gülüş tasarımı.
+          </p>
+          <p data-i18n="t1_time" class="text-xs font-semibold text-slate-800">Süre: 4 – 6 Gün (2 Seans)</p>
+        </div>
+
+        <div class="p-7 rounded-2xl bg-[#F8FAFC] border border-slate-200 hover:border-teal-600/40 transition">
+          <span class="text-xs font-semibold text-teal-700 uppercase">02 • Cerrahi</span>
+          <h3 data-i18n="t2_title" class="text-xl font-bold mt-2 mb-2">3D Kılavuzlu Dental İmplant</h3>
+          <p data-i18n="t2_desc" class="text-sm text-slate-600 leading-relaxed mb-4">
+            Dijital tomografi destekli hassas yerleşim ile dikişsiz, hızlı iyileşen kalıcı diş çözümleri.
+          </p>
+          <p data-i18n="t2_time" class="text-xs font-semibold text-slate-800">Süre: Aynı Gün Geçici Diş</p>
+        </div>
+
+        <div class="p-7 rounded-2xl bg-[#F8FAFC] border border-slate-200 hover:border-teal-600/40 transition">
+          <span class="text-xs font-semibold text-teal-700 uppercase">03 • Koruyucu</span>
+          <h3 data-i18n="t3_title" class="text-xl font-bold mt-2 mb-2">Şeffaf Plak (Invisalign)</h3>
+          <p data-i18n="t3_desc" class="text-sm text-slate-600 leading-relaxed mb-4">
+            Metal tel görünümü olmadan, günlük yaşamınızı etkilemeyen çıkarılabilir ortodontik tedavi.
+          </p>
+          <p data-i18n="t3_time" class="text-xs font-semibold text-slate-800">Süre: Kişiye Özel Dijital Plan</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Treatment Plan Selector -->
+  <section id="estimator" class="max-w-4xl mx-auto px-5 py-16 md:py-24">
+    <div class="bg-white border border-slate-200 rounded-3xl p-7 sm:p-10 shadow-sm">
+      <div class="max-w-xl mb-7">
+        <span data-i18n="est_tag" class="text-xs font-semibold uppercase tracking-wider text-teal-700">Hızlı Ön Değerlendirme</span>
+        <h2 data-i18n="est_title" class="text-2xl sm:text-3xl text-slate-900 mt-1 mb-2">Hangi tedaviyle ilgileniyorsunuz?</h2>
+        <p data-i18n="est_sub" class="text-sm text-slate-600">Seçiminize göre tahmini seans süresini görün ve tek tıkla hekim asistanımıza WhatsApp’tan bağlanın.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-3 gap-3 mb-6">
+        <button onclick="selectPlan('smile')" id="plan-smile" class="plan-btn text-left p-4 rounded-xl border-2 border-teal-700 bg-teal-50/50 transition">
+          <p data-i18n="p1_name" class="font-bold text-sm text-slate-900">Gülüş Tasarımı</p>
+          <p data-i18n="p1_sub" class="text-xs text-slate-500 mt-0.5">Lamina / Zirkonyum</p>
+        </button>
+        <button onclick="selectPlan('implant')" id="plan-implant" class="plan-btn text-left p-4 rounded-xl border border-slate-200 hover:border-slate-300 transition">
+          <p data-i18n="p2_name" class="font-bold text-sm text-slate-900">İmplant Tedavisi</p>
+          <p data-i18n="p2_sub" class="text-xs text-slate-500 mt-0.5">Tek veya Çoklu Diş</p>
+        </button>
+        <button onclick="selectPlan('aligner')" id="plan-aligner" class="plan-btn text-left p-4 rounded-xl border border-slate-200 hover:border-slate-300 transition">
+          <p data-i18n="p3_name" class="font-bold text-sm text-slate-900">Şeffaf Plak & Beyazlatma</p>
+          <p data-i18n="p3_sub" class="text-xs text-slate-500 mt-0.5">Estetik Düzenleme</p>
+        </button>
+      </div>
+
+      <div class="bg-[#F8FAFC] border border-slate-200 rounded-2xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <p id="planResultTitle" class="font-bold text-slate-900">Gülüş Tasarımı — Ortalama 5 Gün İstanbul Ziyareti</p>
+          <p id="planResultDesc" class="text-xs text-slate-600 mt-1">Ücretsiz 3D dijital gülüş önizlemesi ve panoramik röntgen dahildir.</p>
+        </div>
+        <a id="planWaLink"
+           href="https://wa.me/905550000000?text=Merhaba%2C%20G%C3%BCl%C3%BC%C5%9F%20Tasar%C4%B1m%C4%B1%20i%C3%A7in%20%C3%BCcretsiz%20%C3%B6n%20muayene%20bilgisi%20almak%20istiyorum."
+           target="_blank"
+           data-i18n="est_cta"
+           class="bg-teal-700 hover:bg-teal-800 text-white text-sm font-semibold px-5 py-3 rounded-xl whitespace-nowrap text-center transition">
+          WhatsApp’tan Fiyat Sor
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Us & Footer -->
+  <footer id="why" class="bg-[#0F172A] text-slate-300 py-14 px-5">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h3 class="serif text-2xl text-white mb-2">Nişantaşı Dental Studio</h3>
+        <p data-i18n="foot_desc" class="text-sm text-slate-400 max-w-md leading-relaxed">
+          Teşvikiye Mah. Vali Konağı Cad. No: 78, Şişli / İstanbul • Osmanbey Metro’ya 4 dk yürüme mesafesi.
+        </p>
+      </div>
+      <div class="md:text-right text-xs text-slate-500 space-y-1">
+        <p data-i18n="foot_hours">Pazartesi – Cumartesi: 09:30 – 19:30</p>
+        <p>Demo site built & written by [Your Name] — Web Development & Conversion Copywriting</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    let lang = "tr";
+    let activePlan = "smile";
+
+    const data = {
+      tr: {
+        top_bar: "Teşvikiye Mah. Vali Konağı Cad. Nişantaşı / İstanbul • Ücretsiz İlk Muayene & 3D Tarama",
+        nav_treat: "Tedaviler",
+        nav_why: "Neden Biz?",
+        nav_est: "Planlama",
+        nav_cta: "Randevu Al",
+        hero_tag: "Sağlık Turizmi Yetki Belgeli Klinik",
+        hero_title: "Doğal görünümlü gülüş tasarımı, ağrısız ve şeffaf tedavi süreci.",
+        hero_sub: "3D dijital ağız içi tarama ile tedavinize başlamadan önce yeni gülüşünüzü görün. Sürpriz maliyetler olmadan uzman hekim kadromuzla tanışın.",
+        hero_btn1: "Tedavi Planı Oluştur",
+        hero_btn2: "WhatsApp Ön Görüşme",
+        stat_1: "Klinik Deneyim",
+        stat_2: "Hasta Yorumu",
+        stat_3: "Hızlı Dijital Tasarım",
+        badge_title: "İsviçre & Alman İmplant Sistemleri",
+        badge_sub: "Uluslararası sertifikalı ve ömür boyu garantili",
+        treat_title: "Uzmanlık Alanlarımız",
+        treat_sub: "Her tedavi planı yüz hatlarınıza, diş yapınıza ve zaman planınıza göre kişiselleştirilir.",
+        t1_title: "Zirkonyum & Porselen Lamina",
+        t1_desc: "Diş dokusunu minimum düzeyde koruyarak ışık geçirgenliği yüksek, doğal beyazlıkta gülüş tasarımı.",
+        t1_time: "Süre: 4 – 6 Gün (2 Seans)",
+        t2_title: "3D Kılavuzlu Dental İmplant",
+        t2_desc: "Dijital tomografi destekli hassas yerleşim ile dikişsiz, hızlı iyileşen kalıcı diş çözümleri.",
+        t2_time: "Süre: Aynı Gün Geçici Diş",
+        t3_title: "Şeffaf Plak (Invisalign)",
+        t3_desc: "Metal tel görünümü olmadan, günlük yaşamınızı etkilemeyen çıkarılabilir ortodontik tedavi.",
+        t3_time: "Süre: Kişiye Özel Dijital Plan",
+        est_tag: "Hızlı Ön Değerlendirme",
+        est_title: "Hangi tedaviyle ilgileniyorsunuz?",
+        est_sub: "Seçiminize göre tahmini seans süresini görün ve tek tıkla hekim asistanımıza WhatsApp’tan bağlanın.",
+        p1_name: "Gülüş Tasarımı",
+        p1_sub: "Lamina / Zirkonyum",
+        p2_name: "İmplant Tedavisi",
+        p2_sub: "Tek veya Çoklu Diş",
+        p3_name: "Şeffaf Plak & Beyazlatma",
+        p3_sub: "Estetik Düzenleme",
+        est_cta: "WhatsApp’tan Fiyat Sor",
+        foot_desc: "Teşvikiye Mah. Vali Konağı Cad. No: 78, Şişli / İstanbul • Osmanbey Metro’ya 4 dk yürüme mesafesi.",
+        foot_hours: "Pazartesi – Cumartesi: 09:30 – 19:30",
+        plans: {
+          smile: {
+            title: "Gülüş Tasarımı — Ortalama 5 Gün İstanbul Ziyareti",
+            desc: "Ücretsiz 3D dijital gülüş önizlemesi ve panoramik röntgen dahildir.",
+            wa: "Merhaba%2C%20G%C3%BCl%C3%BC%C5%9F%20Tasar%C4%B1m%C4%B1%20i%C3%A7in%20%C3%BCcretsiz%20%C3%B6n%20muayene%20bilgisi%20almak%20istiyorum."
+          },
+          implant: {
+            title: "3D Dental İmplant — Aynı Gün Geçici Diş Seçeneği",
+            desc: "3D tomografi analizi sonrası net tedavi takvimi ve garanti belgesi sunulur.",
+            wa: "Merhaba%2C%20Dental%20%C4%B0mplant%20tedavisi%20i%C3%A7in%20bilgi%20ve%20fiyat%20almak%20istiyorum."
+          },
+          aligner: {
+            title: "Şeffaf Plak & Lazer Beyazlatma — Tek Seansta Başlangıç",
+            desc: "Dijital ölçü alımı 15 dakika sürer, plaklarınız özel olarak üretilir.",
+            wa: "Merhaba%2C%20%C5%9Eeffaf%20Plak%20ve%20Beyazlatma%20i%C3%A7in%20randevu%20almak%20istiyorum."
+          }
+        }
+      },
+      en: {
+        top_bar: "Teşvikiye Mah. Vali Konağı Cad. Nişantaşı / Istanbul • Free 3D Digital Scan & Consultation",
+        nav_treat: "Treatments",
+        nav_why: "Why Us",
+        nav_est: "Treatment Planner",
+        nav_cta: "Book Consultation",
+        hero_tag: "Certified International Health Tourism Clinic",
+        hero_title: "Natural-looking smile design with painless, transparent care.",
+        hero_sub: "Preview your new smile in 3D before treatment even begins. Meet our English-speaking specialists in Nişantaşı with zero hidden fees.",
+        hero_btn1: "Build Treatment Plan",
+        hero_btn2: "WhatsApp Consultation",
+        stat_1: "Clinical Experience",
+        stat_2: "Verified Patient Reviews",
+        stat_3: "Digital Smile Turnaround",
+        badge_title: "Swiss & German Implant Systems",
+        badge_sub: "Internationally certified with lifetime warranty",
+        treat_title: "Core Dental & Aesthetic Treatments",
+        treat_sub: "Every treatment plan is tailored to your facial proportions, tooth health, and travel schedule.",
+        t1_title: "Zirconium & Porcelain Veneers",
+        t1_desc: "Minimally invasive smile makeovers engineered for natural translucency and long-term durability.",
+        t1_time: "Timeline: 4 – 6 Days (2 Visits)",
+        t2_title: "3D-Guided Dental Implants",
+        t2_desc: "Computer-guided placement for faster healing, minimal discomfort, and permanent restoration.",
+        t2_time: "Timeline: Same-Day Temporary Teeth",
+        t3_title: "Clear Aligners (Invisalign)",
+        t3_desc: "Discreet, removable orthodontic alignment designed around your daily routine.",
+        t3_time: "Timeline: Custom Digital Plan",
+        est_tag: "Instant Pre-Assessment",
+        est_title: "Which treatment are you exploring?",
+        est_sub: "Select a procedure to view typical visit timelines and message our patient coordinator directly on WhatsApp.",
+        p1_name: "Smile Makeover",
+        p1_sub: "Veneers / Zirconium",
+        p2_name: "Dental Implants",
+        p2_sub: "Single or Full Arch",
+        p3_name: "Clear Aligners & Whitening",
+        p3_sub: "Aesthetic Alignment",
+        est_cta: "Get Quote on WhatsApp",
+        foot_desc: "Teşvikiye Mah. Vali Konağı Cad. No: 78, Şişli / Istanbul • 4-minute walk from Osmanbey Metro.",
+        foot_hours: "Monday – Saturday: 09:30 – 19:30",
+        plans: {
+          smile: {
+            title: "Smile Makeover — Average 5-Day Istanbul Visit",
+            desc: "Includes complimentary 3D digital smile preview and panoramic X-ray.",
+            wa: "Hi%2C%20I%27d%20like%20a%20free%20consultation%20and%20quote%20for%20a%20Smile%20Makeover."
+          },
+          implant: {
+            title: "3D Dental Implants — Same-Day Temporary Teeth Option",
+            desc: "Includes 3D tomography scan, clear timeline, and international implant passport.",
+            wa: "Hi%2C%20I%27d%20like%20information%20and%20pricing%20for%20Dental%20Implants."
+          },
+          aligner: {
+            title: "Clear Aligners & Laser Whitening — Single-Visit Digital Scan",
+            desc: "15-minute 3D intraoral scan with custom aligner roadmap.",
+            wa: "Hi%2C%20I%27d%20like%20to%20book%20a%20consultation%20for%20Clear%20Aligners."
+          }
+        }
+      }
+    };
+
+    function selectPlan(planKey) {
+      activePlan = planKey;
+      document.querySelectorAll(".plan-btn").forEach((btn) => {
+        btn.className = "plan-btn text-left p-4 rounded-xl border border-slate-200 hover:border-slate-300 transition";
+      });
+      document.getElementById("plan-" + planKey).className =
+        "plan-btn text-left p-4 rounded-xl border-2 border-teal-700 bg-teal-50/50 transition";
+
+      const p = data[lang].plans[planKey];
+      document.getElementById("planResultTitle").textContent = p.title;
+      document.getElementById("planResultDesc").textContent = p.desc;
+      document.getElementById("planWaLink").href = "https://wa.me/905550000000?text=" + p.wa;
+    }
+
+    function switchLang() {
+      lang = lang === "tr" ? "en" : "tr";
+      document.getElementById("langBtn").textContent = lang === "tr" ? "EN" : "TR";
+      document.documentElement.lang = lang;
+
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (data[lang][key]) el.textContent = data[lang][key];
+      });
+      selectPlan(activePlan);
+    }
+  </script>
+</body>
+</html>
